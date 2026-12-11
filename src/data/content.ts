@@ -1,9 +1,9 @@
 export const profile = {
   name: "Ricardo Tortoledo",
   short: "RT",
-  email: "ricardo@tortoledo.dev",
-  github: "https://github.com",
-  linkedin: "https://linkedin.com",
+  email: "tortoledoricardo@gmail.com",
+  linkedin: "https://www.linkedin.com/in/ricardo-tortoledo-3547102ab/",
+  github: "https://github.com/RicardoT1201",
 };
 
 export const marquee = [
